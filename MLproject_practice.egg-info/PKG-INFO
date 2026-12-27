@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: MLproject_practice
+Version: 0.0.1
+Author: Anil
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: scikit-learn
+Requires-Dist: seaborn
